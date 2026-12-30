@@ -1,0 +1,2 @@
+id,train_last_label_at,fit_at,eval_first_decision_at,eval_last_decision_at
+synthetic-fold,2026-01-06T11:00:00Z,2026-01-05T16:00:00Z,2026-01-06T09:00:00Z,2026-01-06T15:00:00Z

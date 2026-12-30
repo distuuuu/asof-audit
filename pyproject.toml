@@ -1,0 +1,18 @@
+[project]
+name = "asof-audit"
+version = "0.1.0"
+description = "Offline timestamp integrity checks for quantitative backtests"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
+
+[project.scripts]
+asof-audit = "asof_audit.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["asof_audit*"]
